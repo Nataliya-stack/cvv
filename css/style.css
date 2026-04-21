@@ -1,0 +1,123 @@
+body {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#container {
+    display: flex;    
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.block1 {
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    padding: 5px; 
+}
+
+.block2 {
+    display: flex;
+    flex-direction: column;
+    width: 55%;
+    padding: 5px;
+} 
+  
+.rectangule1 {
+    width: 300px;
+    height: 60px;
+    background-color: rgb(31, 58, 43);
+}
+
+.rectangule2 {
+    width: 300px;
+    height: 5px;
+    background-color: rgb(31, 58, 43);
+    margin-top: 5px;
+}
+
+.column {
+    background-color: rgb(31, 58, 43);
+    width: 300px;
+}
+
+h2 {
+    font-size: 40px;
+    font-family: "Crimson Text", serif;
+    margin: 0px;
+}
+
+h3{
+    font-size: 25px;
+    font-family: "Crimson Text", serif;
+    margin: 5px;
+}
+
+h4 {
+    font-size: 20px;
+    font-family: "Crimson Text", serif;
+    margin-top: 40px;
+}
+
+.foto {
+    margin: 5px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.fg {
+    margin: 0 20px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.fg:hover {
+    transform: scale(1.2);
+    color: rgb(186, 227, 204);
+}
+
+figcaption {
+    font-size: 20px;
+}
+
+li {
+    font-size: 16px;
+    font-family: "Crimson Text", serif;
+    font-weight: lighter;
+}
+
+.par {
+    margin: 90px 20px 5px 20px;
+    color: white;
+    font-family: "Crimson Text", serif;
+    font-size: 24px;
+}
+
+.mybutton {
+    margin: 90px 20px 5px 20px;
+    color: white;
+    font-family: "Crimson Text", serif;
+    font-size: 24px;
+    background-color: rgb(31, 58, 43);
+    border: 1px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mybutton:hover {
+    background-color: rgb(186, 227, 204);    
+    transform: scale(1.1);
+}
+
+.titulo {
+    text-decoration: none;
+    color: white;
+}
+
+.titulo:hover {
+    color: rgb(31, 58, 43);
+}
+
